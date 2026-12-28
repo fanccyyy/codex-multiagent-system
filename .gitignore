@@ -1,0 +1,44 @@
+# Системные и локальные файлы
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.bak
+*.zip
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Локальная конфигурация и учётные данные
+/.codex/
+/.agents/
+config.toml
+auth.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Состояние Codex, отчёты и промежуточные файлы
+sessions/
+archived_sessions/
+*.jsonl
+*.sqlite*
+multiagent-backup-*/
+/work/
+/outputs/
+/evals/results/

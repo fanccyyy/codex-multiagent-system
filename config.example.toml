@@ -1,0 +1,10 @@
+# Переносимые параметры. Порядок корневых ключей важен для TOML.
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+service_tier = "default"
+
+[mcp_servers.openaiDeveloperDocs]
+url = "https://developers.openai.com/mcp"
+
+[mcp_servers.context7]
+url = "https://mcp.context7.com/mcp/oauth"
